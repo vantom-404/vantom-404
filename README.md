@@ -77,9 +77,9 @@ A WhatsApp sticker platform for creating, organizing, uploading, and sharing sti
 
 ### 📰 [Alhakea News Maker](https://github.com/vantom-404/alhakea-news-maker)
 
-A TypeScript-based news-creation project. Its README and feature documentation are planned for a project-specific refresh.
+Arabic-first visual news-card editor with article summarization, image composition, Arabic typography, and export-oriented canvas tools.
 
-**Tech:** TypeScript
+**Tech:** React · TypeScript · Vite · Google GenAI
 
 [Repository](https://github.com/vantom-404/alhakea-news-maker)
 
@@ -88,9 +88,9 @@ A TypeScript-based news-creation project. Its README and feature documentation a
 
 ### 🎤 [MicDroid](https://github.com/vantom-404/MicDroid)
 
-An Android audio and vocal-processing project. The repository description and implementation status should be clarified as part of its documentation refresh.
+Legacy Android audio recorder and pitch-correction application using the Autotalent native audio-processing code.
 
-**Tech:** Android · Kotlin
+**Tech:** Java · Android SDK · JNI · C
 
 [Repository](https://github.com/vantom-404/MicDroid)
 
